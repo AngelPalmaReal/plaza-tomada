@@ -1,0 +1,9 @@
+{
+  "name": "plaza-tomada",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "dependencies": {
+    "ws": "8.18.0"
+  }
+}
